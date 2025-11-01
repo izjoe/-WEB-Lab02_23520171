@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>JSX Without React</title>
+    <style>
+      body {
+        font-family: 'Poppins', sans-serif;
+        background-color: #ffe6f2;
+        color: #5a3e4d;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        min-height: 100vh;
+      }
+      button {
+        background-color: #ffb3c6;
+        border: none;
+        border-radius: 8px;
+        padding: 6px 12px;
+        color: #5a3e4d;
+        font-weight: 600;
+        cursor: pointer;
+        transition: 0.2s;
+      }
+      button:hover {
+        background-color: #ff99b9;
+        transform: scale(1.05);
+      }
+      input {
+        border: 2px solid #ffcce0;
+        border-radius: 8px;
+        padding: 6px 10px;
+        outline: none;
+        transition: 0.2s;
+      }
+      input:focus {
+        border-color: #ff99b9;
+      }
+      .card {
+        background: white;
+        border-radius: 16px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        padding: 20px;
+        margin-top: 20px;
+        width: 340px;
+      }
+      h1, h2 {
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
